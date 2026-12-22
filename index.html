@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>PartyBox — игры для большой компании</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;700&family=Unbounded:wght@600;800&display=swap">
+  <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body>
+
+<header class="wrap">
+  <div class="top">
+    <h1>Party<span>Box</span></h1>
+    <button class="btn" id="theme" type="button" aria-label="Сменить тему">🌓</button>
+  </div>
+  <p class="slogan">Достаньте игру раньше, чем все достанут телефоны.</p>
+  <div class="actions">
+    <input class="search" id="q" type="search" placeholder="Найти игру по названию" aria-label="Поиск по названию игры" autocomplete="off">
+    <button class="btn primary" id="random" type="button">🎲 Случайная игра</button>
+  </div>
+</header>
+
+<div class="bar" id="filterBar">
+  <div class="wrap">
+    <div class="tools">
+      <button class="chip" id="toggle" type="button" aria-expanded="false" aria-controls="filters">⚙️ Фильтры</button>
+      <button class="chip" id="favOnly" type="button" aria-pressed="false">♥ Избранное</button>
+      <button class="chip" id="reset" type="button" hidden>Сбросить</button>
+      <span class="count" id="count" aria-live="polite"></span>
+    </div>
+    <div id="filters"></div>
+    <nav class="row nav" id="nav" aria-label="Разделы"></nav>
+  </div>
+</div>
+
+<!-- Каталог игр -->
+<main class="wrap" id="main"></main>
+
+<!-- Контейнер для интерактивных игр (скрыт, пока не запущена игра) -->
+<section class="wrap" id="gameContainer" hidden></section>
+
+<footer class="wrap">Правила приведены в популярных вариантах. В вашей компании можно играть по-своему.</footer>
+
+<dialog id="modal" aria-labelledby="mTitle"></dialog>
+
+<script type="module" src="./js/app.js"></script>
+</body>
+</html>
+<!-- python -m http.server 8000 -!>
